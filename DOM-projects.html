@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .subscribe-btn{
+            font-weight: 800;
+            color: white;
+            background-color: black;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 50px;
+            cursor: pointer;
+        }
+        .is-subscribe{
+            background-color: rgb(240, 240, 240);
+            color: black;
+        }
+        .js-input{
+            padding: 10px;
+        }
+        .js-btn{
+            background-color: rgba(27, 166, 27, 0.763);
+            color: white;
+            border: none;
+            font-size: 15px;
+            padding: 12px 15px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <p>You Tube subscribe button</p>
+    <button class="js-subscribe-btn subscribe-btn" onclick="subscribe()">Subscribe</button><br>
+    <hr>
+    <p>Amazon shipping calculator</p>
+    <input placeholder="Cost of order" class="js-input" onkeydown="handleKeyDown(event)">
+    <button class="js-btn" onclick="calculate()">Calculate</button>
+    <p class="js-result"></p>
+    <br>
+    <hr>
+    <input placeholder="Type something" class="js-input2" onkeyup="
+      const inpElement=document.querySelector('.js-input2');
+      document.querySelector('.js-type').innerHTML=inpElement.value">
+      <p class="js-type"></p>
+    <script>
+        function handleKeyDown(event){
+            if(event.key==='Enter'){
+                calculate();
+            }
+        }
+        function calculate(){
+            let val=document.querySelector('.js-input').value;
+            val=Number(val);
+            if(val<=40){
+                val+=10;
+            }
+            document.querySelector('.js-result').innerHTML=`$${val.toFixed(2)}`;
+        }
+        function subscribe(){
+            const btnElement=document.querySelector('.js-subscribe-btn');
+            if(btnElement.innerText==='Subscribe'){
+                btnElement.innerHTML='Subscribed';
+                btnElement.classList.add('is-subscribe');
+            }else{
+                btnElement.innerText='Subscribe'
+                btnElement.classList.remove('is-subscribe');
+            }
+        }
+    </script>
+</body>
+</html>

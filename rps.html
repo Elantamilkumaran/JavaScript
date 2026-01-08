@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock-Paper-Scissors</title>
+    <style>
+        h1{
+            color: hsl(0, 0%, 30%);
+            font-size: 3rem;
+        }
+        body{
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .keys button{
+            font-size: 8rem;
+            background-color: hsl(196, 83%, 50%);
+            border: none;
+            padding: 11px;
+            border-radius: 130px;
+            margin-right: 11px;
+            transition: background-color 0.5s ease;
+        }
+        .keys button:hover{
+            background-color: hsl(196, 83%, 65%);
+        }
+        #playdisplay,#comdisplay{
+            margin-top: 5px;
+            font-size: 3rem;
+            color: hsl(0, 0%, 30%);
+        }
+        #resultdisplay{
+            margin-top: 11px;
+            font-size: 5rem;
+        }
+        .greentext,#playscore{
+            color: rgb(74, 207, 74);
+        }
+        .redtext,#comscore{
+            color: rgb(219, 43, 43);
+        }
+        .bluetext{
+            color:rgb(35, 196, 196);
+        }
+        .score{
+            font-size: 3rem;
+            margin-top: 11px;
+            color: hsl(0, 0%, 30%);
+        }
+    </style>
+</head>
+<body>
+    <h1>Rock-Paper-Scissors</h1>
+    <div class="keys">
+        <button onclick="playgame('rock')">👊</button>
+        <button onclick="playgame('paper')">🖐️</button>
+        <button onclick="playgame('scissor')">✌️</button>
+        </div>
+        <div id="playdisplay">Player:</div>
+        <div id="comdisplay">Computer:</div>
+        <div id="resultdisplay">
+        </div>
+        <div class="score">
+            Player:
+            <span id="playscore">0</span>
+        </div>
+        <div class="score">
+            Computer:
+            <span id="comscore">0</span>
+        </div>
+    <script src="rps.js"></script>
+</body>
+</html>

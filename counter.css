@@ -1,0 +1,41 @@
+#t{
+    text-align: center;
+    font-size: 150px;
+    font-family:Bitcount Grid Single;
+    margin-right: 15px;
+    margin-left: 0;
+    font-weight: 350;
+    color: rgb(250, 111, 194);
+    transition: color 0.25s;
+}
+#t:hover{
+    color: orange;
+}
+.btncontainer{
+    text-align: center;
+}
+#increasebtn,#resetbtn,#decreasebtn{
+    width: 100px;
+    height: 50px;
+    margin-right: 30px;
+    border-radius: 10px;
+    font-size: 15px;
+    border-color: rgb(250, 111, 194);
+    border-style: solid;
+    background-color: rgb(164, 215, 247);
+    color: blueviolet;
+    transition: background-color 0.25s;
+}
+#increasebtn:hover,#decreasebtn:hover,#resetbtn:hover{
+    background-color:rgb(85, 176, 233);
+}
+#increasebtn:active{
+    background-color:rgb(21, 247, 104);
+}
+#decreasebtn:active{
+    background-color:rgb(246, 55, 55);
+}
+#resetbtn:active{
+    background-color:rgb(250, 111, 194);
+}
+

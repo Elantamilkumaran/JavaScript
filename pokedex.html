@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokedex</title>
+    <link rel="icon" href="images/pokeball.png">
+    <style>
+    .head{
+        color: rgb(215, 72, 72);
+        display: flex;
+        align-items: center;
+        margin-bottom: 9px;
+    }
+    .head img{
+        height: 35px;
+    }
+    .btn{
+        background-color: white;
+        color: rgb(215, 72, 72);
+        border-color: rgb(215, 72, 72);
+        border-style: solid;
+        border-radius: 5px;
+    }
+    #pokemonsprite{
+        margin-top: 11px;
+        height: 150px;
+    }
+    #pokemonname{
+        border-radius: 5px;
+        border-style: solid;
+        padding: 5px;
+    }
+    </style>
+</head>
+<body>
+    <div class="head">
+    <h1 style="margin: 0; margin-right: 9px;">
+        Pokedex 
+    </h1>
+    <img src="images/pokeball.png">
+    </div>
+    <input type="text" id="pokemonname" placeholder="Type pokemon name">
+    <button class="btn" onclick="fetchdata()">Fetch Pokemon</button>
+    <img src="" alt="Pokemon Sprite" id="pokemonsprite" style="display: none;">
+    <script src="pokedex.js"></script>
+</body>
+</html>

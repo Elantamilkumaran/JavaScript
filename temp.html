@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>temperature converter</title>
+</head>
+<body>
+    <form>
+        <h1>
+            temperature
+        </h1>
+        <input type="number" id="textbox" value="0">
+        <input type="radio" id="ctf" name="unit">
+        <label for="ctf">c to f</label>
+        <input type="radio" id="ftc" name="unit">
+        <label for="ftc">f to c</label>
+        <button type="button" onclick="convert()">submit</button>
+        <p id="res"></p>
+    </form>
+    <script src="temp.js"></script>
+</body>
+</html>
